@@ -14,3 +14,12 @@
 // The method to be called is determined at runtime based on the actual object type
 
 #endregion
+#region Question 2
+
+// A) The sealed keyword prevents other classes from inheriting from the class
+
+// B) A sealed class prevents inheritance while a sealed method prevents further overriding
+
+// C) No, because the sealed keyword prevents derived classes from overriding the method again
+
+#endregion
