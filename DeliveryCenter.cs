@@ -4,7 +4,7 @@
 public class DeliveryCenter
 {
     public string CenterName { get; set; } = "Unknown";
-
+    public Driver? Driver { get; set; }
     private Shipment?[] shipments = new Shipment?[20];
 
     public Shipment? this[int index]
@@ -72,6 +72,8 @@ public class DeliveryCenter
     {
         Console.WriteLine("================================");
         Console.WriteLine($"Delivery Center: {CenterName}");
+        if (Driver != null)
+        Console.WriteLine($"Driver: {Driver.FullName}");
         Console.WriteLine("================================");
 
         foreach (Shipment? shipment in shipments)

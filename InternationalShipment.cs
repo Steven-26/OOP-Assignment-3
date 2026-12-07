@@ -47,6 +47,10 @@ public class InternationalShipment : Shipment
         Console.WriteLine($"Destination Country: {DestinationCountry}");
         Console.WriteLine($"Customs Fee: {CustomsFee} EGP");
     }
+    public virtual void GenerateCustomsReport()
+    {
+        Console.WriteLine("Customs Report");
+    }
 }
 
 #endregion
